@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #0d1117;   /* Dark background */
+  color: #e6edf3;              /* Light text */
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #58a6ff;              /* Soft blue heading */
+}
+
+article {
+  background: #161b22;         /* Slightly lighter dark card */
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #30363d;   /* Subtle border */
+  box-shadow: 0px 1px 4px rgba(255, 255, 255, 0.05);
+}
+
+article:hover {
+  background: #1f242d;         /* Hover brightness */
+  transition: 0.2s ease;
+}
